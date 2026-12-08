@@ -6,7 +6,7 @@ require (
 	github.com/gaterace/dml-go v1.2.1
 	github.com/go-kit/kit v0.13.0
 	github.com/go-sql-driver/mysql v1.8.1
-	github.com/golang-jwt/jwt v3.2.2+incompatible
+	github.com/golang-jwt/jwt/v4 v4.0.0
 	github.com/gorilla/mux v1.8.1
 	github.com/juju/gnuflag v1.0.0
 	github.com/kylelemons/go-gypsy v1.0.0

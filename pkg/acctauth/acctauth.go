@@ -32,7 +32,7 @@ import (
 	"google.golang.org/grpc/metadata"
 
 	pb "github.com/gaterace/mservice/pkg/mserviceaccount"
-	"github.com/golang-jwt/jwt"
+	"github.com/golang-jwt/jwt/v4"
 )
 
 const (
